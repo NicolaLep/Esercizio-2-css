@@ -1,0 +1,156 @@
+.Logo{
+    height: 150px;
+    width: 150px;
+    padding: 20px;
+}
+h1 {
+    font-family:"Lexed Giga", sans-serif;
+    font-size: 30px;
+    color:white;
+
+    
+}
+header{
+    display: flex;
+    align-items: center; 
+    justify-content:flex-start;
+    padding: 15px 30px; 
+
+    color: #ffffff;
+}
+nav ul{
+    list-style: none;
+    padding:0px;
+    margin: 0px;
+    display: flex;
+    justify-content: center;
+   
+}
+
+nav ul li{
+    margin: 0px 15px;
+    font-family: "legend Giga";
+    font-size: 20px;
+     font-family:"Lexed Giga", sans-serif;
+   
+
+}
+nav ul li:hover{
+    color: rgb(239, 255, 9);
+}
+
+h3{
+    color:yellow;
+    font-family:"Lexed Giga", sans-serif;
+
+}
+body{
+    background-color: gray;
+}
+p{
+    color:white;
+    font-family:"Lexed Giga", sans-serif;
+    font-size: 15px;
+    padding: 0px;
+    margin: 0px;
+    border: 0px;
+    
+}
+h2{
+   color:white;
+    font-family:"Lexed Giga", sans-serif;
+    text-align:start;
+    
+}
+img{
+ width:300px;
+ border-radius: 10px;
+
+}
+.flex{
+    width:100%;
+    display: flex;
+    justify-content:space-around;
+   
+
+}
+.posizione{
+    width:500px;
+    display: flex;
+    flex-direction: column;
+    align-items:start;
+    margin: 10px;
+}
+
+.btn{
+background-color:transparent;
+border:transparent;
+color: Yellow; 
+font-family: "lexed Giga",sans-serif;
+font-weight: bold;
+padding: 8px 15px;
+margin-left: auto; 
+margin-bottom: 0px; 
+margin-right: 20px;
+
+}
+
+
+    
+
+
+.Asd{
+    display: flex;
+    flex-direction:column;
+    background-color: yellow;
+    color:black;
+    padding: 20px;
+    border-radius: 20PX;
+    border: 100px;
+    width:600px;
+    margin: 0 auto;
+    margin-top: 70px;
+   
+}
+.Asd h2{
+    color:black;
+}
+.Asd p{
+    color:black;
+}
+
+footer {
+    display: flex;
+    justify-content:space-evenly;
+    color: white;
+    font-family: "lexed Giga",sans-serif;
+    height: 20vh;
+    margin-top: 30px;
+    padding:10px;
+   
+}
+
+footer ul{
+    list-style: none;
+}
+
+
+.icona{
+    background: color black;
+    color: white;
+    width: 50px;
+    height: 50px;
+    border-radius:20%;
+    animation-name: icon;
+    animation-duration: 2s;
+    animation-iteration-count: infinite;
+
+}
+
+@keyframes icon {
+0%{
+    transform: translateY(30px);
+}100%{
+    transform: translateY(0px);
+}
+} 
